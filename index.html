@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[NOME_DO_PET_SHOP_OU_VET] | Cuidado com Amor e Especialização</title>
+    <meta name="description" content="Cuidamos do seu pet como membro da família. [Especialidades & Mimos] em um ambiente acolhedor e seguro.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mint: '#E0F7F4',
+                        mintDark: '#A7D7D0',
+                        pastelYellow: '#FFF9C4',
+                        softCream: '#FFFBF0',
+                        petBlue: '#4FB3C1',
+                        petOrange: '#FFB347'
+                    },
+                    fontFamily: {
+                        title: ['Fredoka', 'sans-serif'],
+                        body: ['Quicksand', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        '4xl': '2rem',
+                        '5xl': '3rem',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.75s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .paw-trail {
+            pointer-events: none;
+            position: fixed;
+            z-index: 9999;
+            width: 20px;
+            height: 20px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%234FB3C1" stroke="none"><path d="M11 5c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM7 7c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM12 18c-2.2 0-4-1.8-4-4 0-1.1.9-2 2-2s2 .9 2 2 .9 2 2 2 2-.9 2-2 .9-2 2-2 2 1.8 2 4 0 2.2-1.8 4-4 4z"/></svg>');
+            background-size: contain;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .heart-pulse:hover {
+            animation: heartPulse 0.4s ease-out forwards;
+        }
+
+        @keyframes heartPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1.05); }
+        }
+
+        .whatsapp-pulse {
+            animation: pulse-animation 2s infinite;
+        }
+
+        @keyframes pulse-animation {
+            0% { box-shadow: 0 0 0 0px rgba(34, 197, 94, 0.5); }
+            100% { box-shadow: 0 0 0 20px rgba(34, 197, 94, 0); }
+        }
+    </style>
+</head>
+
+<body class="bg-softCream font-body text-gray-700 overflow-x-hidden">
+
+    <!-- Header Fixo -->
+    <header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-mint shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-mint p-2 rounded-full">
+                    <i data-lucide="paw-print" class="text-petBlue"></i>
+                </div>
+                <span class="font-title text-2xl text-petBlue tracking-tight">[NOME_DA_CLÍNICA]</span>
+            </div>
+            
+            <nav class="hidden md:flex gap-8 font-medium">
+                <a href="#servicos" class="hover:text-petBlue transition-colors">Saúde & Banho</a>
+                <a href="#hotel" class="hover:text-petBlue transition-colors">Hotelzinho</a>
+                <a href="#sobre" class="hover:text-petBlue transition-colors">Nossa Casa</a>
+            </nav>
+
+            <a href="https://wa.me/[WHATSAPP_DA_VET]" class="bg-petBlue text-white px-6 py-3 rounded-full font-bold font-title hover:bg-opacity-90 transition-all transform hover:-translate-y-1 shadow-lg flex items-center gap-2">
+                <i data-lucide="calendar-heart" class="w-5 h-5"></i>
+                Cuidar do Meu Amigo
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 overflow-hidden">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+                <span class="bg-pastelYellow text-yellow-700 px-4 py-2 rounded-full font-bold text-sm uppercase tracking-widest">Acolhimento Puro</span>
+                <h1 class="font-title text-5xl md:text-6xl text-gray-800 leading-tight mt-6">
+                    Zelamos por ele como um <span class="text-petBlue">membro da família.</span>
+                </h1>
+                <p class="text-lg text-gray-600 mt-6 leading-relaxed">
+                    Mais que uma clínica, um hospital de brinquedos e cuidado real. Na <strong>[NOME_DA_CLÍNICA]</strong>, seu pet encontra paz, proteção e o carinho que ele merece.
+                </p>
+                <div class="flex flex-wrap gap-4 mt-10">
+                    <a href="https://wa.me/[WHATSAPP_DA_VET]" class="bg-petOrange text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl hover:scale-105 transition-transform">Agendar Banho ou Consulta</a>
+                    <div class="flex items-center gap-3 text-sm font-semibold text-gray-500">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-mint flex items-center justify-center border-2 border-white">🐶</div>
+                            <div class="w-8 h-8 rounded-full bg-pastelYellow flex items-center justify-center border-2 border-white">🐱</div>
+                            <div class="w-8 h-8 rounded-full bg-mintDark flex items-center justify-center border-2 border-white">🐰</div>
+                        </div>
+                        <span>[Marca de Animais Atendidos]</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative reveal" style="transition-delay: 200ms;">
+                <div class="absolute -z-10 w-full h-full bg-mint rounded-[100px] rotate-3 scale-105"></div>
+                <!-- SUBSTITUIR POR FOTO REAL: Filhote sendo abraçado ou veterinária sorrindo -->
+                <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=800" alt="Pet Feliz" class="rounded-[80px] shadow-2xl border-8 border-white">
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-xl flex items-center gap-4">
+                    <div class="bg-green-100 p-3 rounded-full text-green-600">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-gray-800">Ambiente 100% Seguro</p>
+                        <p class="text-sm text-gray-500 italic">Livre de gaiolas e estresse</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prova Social -->
+    <section class="bg-white py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-title text-4xl text-gray-800">Tutores Felizes, Pets Radiantes</h2>
+                <p class="text-gray-500 mt-4 italic">Histórias reais de quem confia no nosso amor</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card Depoimento 1 -->
+                <div class="bg-softCream p-8 rounded-4xl reveal border border-mint" style="transition-delay: 100ms;">
+                    <div class="flex text-yellow-400 mb-4 text-sm">
+                        <i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i>
+                    </div>
+                    <p class="italic text-gray-700 leading-relaxed">"O melhor lugar que já levei o Floquinho. O Pet Táxi com rastreio me deixa super tranquila e ele volta sempre cheiroso e calmo!"</p>
+                    <div class="mt-6 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?u=1" alt="Tutor">
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Mariana & Floquinho</p>
+                            <p class="text-xs text-gray-400">Cliente há 2 anos</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card Depoimento 2 -->
+                <div class="bg-softCream p-8 rounded-4xl reveal border border-mint" style="transition-delay: 200ms;">
+                    <div class="flex text-yellow-400 mb-4 text-sm">
+                        <i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i>
+                    </div>
+                    <p class="italic text-gray-700 leading-relaxed">"A Dra. [NOME_VET] é um anjo. O atendimento 24h salvou o meu gatinho numa emergência de madrugada. Gratidão eterna!"</p>
+                    <div class="mt-6 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?u=2" alt="Tutor">
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Ricardo & Mingau</p>
+                            <p class="text-xs text-gray-400">Cliente VIP</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card Depoimento 3 -->
+                <div class="bg-softCream p-8 rounded-4xl reveal border border-mint" style="transition-delay: 300ms;">
+                    <div class="flex text-yellow-400 mb-4 text-sm">
+                        <i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i>
+                    </div>
+                    <p class="italic text-gray-700 leading-relaxed">"O hotelzinho é maravilhoso. Recebi fotos do meu cachorro brincando livre o dia todo. Ele nem queria voltar pra casa!"</p>
+                    <div class="mt-6 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-gray-200 overflow-hidden">
+                            <img src="https://i.pravatar.cc/150?u=3" alt="Tutor">
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Carla & Thor</p>
+                            <p class="text-xs text-gray-400">Cliente Amigo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços (Cards Afetuosos) -->
+    <section id="servicos" class="py-20 px-6 bg-mint/30">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-title text-4xl text-gray-800">Mimos & Especialidades</h2>
+                <p class="text-gray-500 mt-4 uppercase tracking-tighter font-bold">Saúde com carinho em cada detalhe</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-5xl text-center shadow-sm hover:shadow-xl transition-all border-b-4 border-petBlue heart-pulse group">
+                    <div class="bg-mint w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="stethoscope" class="text-petBlue"></i>
+                    </div>
+                    <h3 class="font-title text-xl mb-3 text-gray-800 italic">Consultas 24h</h3>
+                    <p class="text-sm text-gray-500">Sempre prontos para cuidar do seu amigo a qualquer hora do dia.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-5xl text-center shadow-sm hover:shadow-xl transition-all border-b-4 border-petOrange heart-pulse group">
+                    <div class="bg-pastelYellow w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="bath" class="text-petOrange"></i>
+                    </div>
+                    <h3 class="font-title text-xl mb-3 text-gray-800 italic">Banho Spa</h3>
+                    <p class="text-sm text-gray-500">Com cromoterapia e massagem relaxante para reduzir o estresse.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-5xl text-center shadow-sm hover:shadow-xl transition-all border-b-4 border-petBlue heart-pulse group">
+                    <div class="bg-mint w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="syringe" class="text-petBlue"></i>
+                    </div>
+                    <h3 class="font-title text-xl mb-3 text-gray-800 italic">Vacinas Importadas</h3>
+                    <p class="text-sm text-gray-500">Imunização de alta qualidade com as melhores marcas do mundo.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-5xl text-center shadow-sm hover:shadow-xl transition-all border-b-4 border-petOrange heart-pulse group">
+                    <div class="bg-pastelYellow w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
+                        <i data-lucide="home" class="text-petOrange"></i>
+                    </div>
+                    <h3 class="font-title text-xl mb-3 text-gray-800 italic">Hotel Silencioso</h3>
+                    <p class="text-sm text-gray-500">Hospedagem VIP sem gaiolas, com recreação e monitoramento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="py-24 px-6 bg-white overflow-hidden">
+        <div class="container mx-auto flex flex-col md:flex-row gap-16 items-center">
+            <div class="w-full md:w-1/2 reveal">
+                <h2 class="font-title text-4xl text-gray-800 mb-8 leading-tight">Como cuidamos de quem você ama...</h2>
+                <ul class="space-y-6 text-lg">
+                    <li class="flex items-start gap-4">
+                        <div class="bg-mint p-2 rounded-lg mt-1"><i data-lucide="truck" class="text-petBlue w-5 h-5"></i></div>
+                        <div>
+                            <strong>Pet Táxi Exclusivo:</strong>
+                            <p class="text-base text-gray-500">Rastreamento via app para você ver onde seu pet está em tempo real.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="bg-pastelYellow p-2 rounded-lg mt-1"><i data-lucide="heart" class="text-petOrange w-5 h-5"></i></div>
+                        <div>
+                            <strong>Spa Relaxante:</strong>
+                            <p class="text-base text-gray-500">[Diferencial Afetuoso] para que o banho seja o momento favorito dele.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="bg-mint p-2 rounded-lg mt-1"><i data-lucide="clock" class="text-petBlue w-5 h-5"></i></div>
+                        <div>
+                            <strong>Sem Filas de Estresse:</strong>
+                            <p class="text-base text-gray-500">Agendamentos espaçados para garantir silêncio e paz no consultório.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-full md:w-1/2 relative reveal" style="transition-delay: 200ms;">
+                <div class="bg-mintDark h-96 w-full rounded-[60px] flex items-center justify-center text-white overflow-hidden">
+                   <!-- Foto da Veterinaria Brincando com Pet -->
+                   <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&q=80&w=800" alt="Veterinária Carinhosa" class="w-full h-full object-cover opacity-90">
+                </div>
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-pastelYellow rounded-full -z-10 animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confiança & Local -->
+    <section class="py-20 bg-softCream px-6">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12">
+            <div class="reveal">
+                <h3 class="font-title text-3xl mb-6">Nossa Casa Pet</h3>
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="map-pin" class="text-petBlue"></i>
+                        <span>[RUA_NÚMERO_BAIRRO_CIDADE]</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="clock" class="text-petBlue"></i>
+                        <span>[HORÁRIOS_ATENDIMENTO]</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="phone-call" class="text-petOrange"></i>
+                        <span class="font-bold text-xl">Plantão: (XX) XXXX-XXXX</span>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-3xl shadow-sm border-4 border-mint h-64 flex items-center justify-center text-gray-400 italic">
+                    [MAPA_OU_IMAGEM_ESTRATÉGICA_FACHADA]
+                </div>
+            </div>
+            <div class="bg-white p-10 rounded-5xl shadow-xl reveal" style="transition-delay: 200ms;">
+                <h3 class="font-title text-3xl mb-6 text-center">Dúvidas Carinhosas</h3>
+                <div class="space-y-4">
+                    <details class="group border-b border-mint pb-4 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold text-gray-700 list-none">
+                            Meu pet não gosta de banho, o que fazem?
+                            <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-500 text-sm">Usamos técnicas de reforço positivo e cromoterapia para acalmar os mais agitados. Nunca forçamos o animal.</p>
+                    </details>
+                    <details class="group border-b border-mint pb-4 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold text-gray-700 list-none">
+                            Quais marcas de vacinas vocês usam?
+                            <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-500 text-sm">Trabalhamos exclusivamente com as melhores marcas importadas (Zoetis, MSD), garantindo a maior proteção possível.</p>
+                    </details>
+                    <details class="group border-b border-mint pb-4 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold text-gray-700 list-none">
+                            Como funciona o hotelzinho?
+                            <i data-lucide="chevron-down" class="group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-4 text-gray-500 text-sm">É necessário estar com as vacinas em dia. O pet fica livre durante o dia em áreas recreativas sob supervisão constante.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-20 pb-10 px-6 border-t border-mint">
+        <div class="container mx-auto text-center">
+            <div class="bg-mint p-6 rounded-[50px] mb-12 max-w-2xl mx-auto reveal">
+                <h2 class="font-title text-3xl text-gray-800 mb-4">Pronto para dar o melhor ao seu amigo?</h2>
+                <p class="mb-8">Agende agora e ganhe um "mimo de boas-vindas" no primeiro banho!</p>
+                <a href="https://wa.me/[WHATSAPP_DA_VET]" class="bg-petBlue text-white px-10 py-5 rounded-full font-bold text-xl shadow-lg hover:scale-105 transition-transform inline-block">Chamar no WhatsApp</a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10 text-left items-start mb-16">
+                <div>
+                    <span class="font-title text-2xl text-petBlue">[NOME_DA_CLÍNICA]</span>
+                    <p class="text-sm mt-4 text-gray-400">Onde o amor pelos animais é a nossa maior especialidade. Cuidamos com a alma.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Serviços VIP</h4>
+                    <ul class="text-sm space-y-2 text-gray-500">
+                        <li>• Estética Animal Relaxante</li>
+                        <li>• Medicina Veterinária Humanizada</li>
+                        <li>• Hospedagem Recreativa</li>
+                        <li>• Vacinação Ética</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Responsável Técnico</h4>
+                    <p class="text-sm text-gray-500"><strong>[NOME_VET_E_CRMV]</strong></p>
+                    <p class="text-xs text-gray-400 mt-2">© 2024 Todos os direitos reservados. Design Afetuoso.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/[WHATSAPP_DA_VET]" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl whatsapp-pulse flex items-center gap-3 group">
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 whitespace-nowrap font-bold">Socorro Pet 24h!</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+    </a>
+
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Intersection Observer para animações de fade-in
+        const observerOptions = {
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Efeito de trilha de patinha no mouse (leve para performance)
+        let lastX = 0;
+        let lastY = 0;
+        const trail = document.createElement('div');
+        trail.className = 'paw-trail';
+        document.body.appendChild(trail);
+
+        document.addEventListener('mousemove', (e) => {
+            const dist = Math.hypot(e.clientX - lastX, e.clientY - lastY);
+            if (dist > 100) { // Só mostra a patinha a cada 100px de movimento
+                const p = trail.cloneNode(true);
+                p.style.left = e.clientX + 'px';
+                p.style.top = e.clientY + 'px';
+                p.style.opacity = '0.3';
+                p.style.transform = `rotate(${Math.random() * 360}deg)`;
+                document.body.appendChild(p);
+                
+                lastX = e.clientX;
+                lastY = e.clientY;
+
+                setTimeout(() => {
+                    p.style.opacity = '0';
+                    setTimeout(() => p.remove(), 300);
+                }, 1000);
+            }
+        });
+
+        // Smooth scroll nativo para âncoras (já via CSS, mas reforçado aqui)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
